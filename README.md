@@ -19,5 +19,5 @@ designed for beginners, especially students working on projects for the first ti
 - The **Troubleshooting** section focused on navigating situations when things go wrong. If you ever run into issues with file changes, check here for more information.
 - Our last section is the Exercises tab. Check out this page for practice scenarios. Work on handling merge conflicts and forking repos using our tutorials - if you ever get stuck, each scenario has an associated solution for you to check out!
 
-### Feedback Form (Coming soon)
+### Feedback Form
 Our guide has a feedback form that can be accessed [here](https://forms.gle/Lda3NkTHPot3EX4P7). If you run into any issues or areas that need improvement - or you just really like our guide - let us know!
